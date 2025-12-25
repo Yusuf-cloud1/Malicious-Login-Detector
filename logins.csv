@@ -1,0 +1,16 @@
+username;ip;status;timestamp
+youssef;10.0.0.1;0;1
+youssef;10.0.0.1;0;2
+youssef;10.0.0.1;1;3
+aymane;192.168.1.5;0;4
+aymane;192.168.1.5;0;5
+benjii;8.8.8.8;0;6
+benjii;8.8.8.8;0;7
+benjii;8.8.8.8;0;8
+benjii;8.8.8.8;0;9
+reda;1.1.1.1;1;10
+reda;3.3.3.3;0;11
+reda;3.3.3.3;0;12
+reda;3.3.3.3;0;13
+reda;3.3.3.3;0;14
+nisrine;9.9.9.9;1;15
